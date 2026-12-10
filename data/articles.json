@@ -1,7 +1,205 @@
 {
-  "lastUpdated": "2026-12-09T18:13:54.027Z",
+  "lastUpdated": "2026-12-10T07:48:08.483Z",
   "totalArticles": 5000,
   "articles": [
+    {
+      "id": "017f79ec4be4cf20",
+      "headline": "SpaceX just fired its harshest shot yet at ATT",
+      "excerpt": "[object Object]",
+      "publishedAt": "2026-12-10T07:22:02.000Z",
+      "url": "https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/",
+      "sourceId": "teslarati",
+      "sourceName": "Teslarati"
+    },
+    {
+      "id": "d9f07c024265fa92",
+      "headline": "Honda's new boss wants to restore 'youthfulness' at struggling automaker - Reuters",
+      "excerpt": "Honda's new boss wants to restore 'youthfulness' at struggling automaker Reuters",
+      "publishedAt": "2026-12-10T07:19:04.000Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
+      "sourceId": "reuters-tesla",
+      "sourceName": "Reuters — Tesla"
+    },
+    {
+      "id": "f67cd932bd8077c8",
+      "headline": "Aktuell: Tesla bringt zu Weihnachten Update mit FSD V15, Grok-KI für Intel und Roadster-Spiel",
+      "excerpt": "[object Object]",
+      "publishedAt": "2026-12-10T05:55:23.000Z",
+      "url": "https://teslamag.de/news/tesla-weihnachten-update-fsd-v15-grok-ki-intel-roadster-spiel-67960",
+      "sourceId": "teslamag",
+      "sourceName": "Teslamag.de"
+    },
+    {
+      "id": "3d0d13d084583b2d",
+      "headline": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network - CNBC",
+      "excerpt": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network CNBC",
+      "publishedAt": "2026-12-10T05:28:50.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ0dGNW9HWTJtQUhUUUhxd3dJUXJGNXR5ckJLNVZuMWJZdEYwSEdmWk1UZkZJYk1ROS1nY085Wl9vZTF1UVRPVzBZUXhkV3JUcHBFTUlRYnkxalh3WHVXb3QyQmp6aG56TmFqdTB0WFJpLTRTR21nRjdTMWxzTEVwUE530gGHAUFVX3lxTE15dWFhel9wRWQ1aE52RjR0RXhNTDVFRm9xcmxqb1l1cjhKY003SmFCRWp0WXp3eWQ0R3EtWURxcTQtNWxVeGZTZ2hrSjhMN3d0REFNT3lxb0EwV3ZEbkowSHRfUGUyaVlkTlowZ20xQndJVXUyWnNkU2tzOXB5Tkk4eWJPcUEySQ?oc=5",
+      "sourceId": "cnbc-tesla",
+      "sourceName": "CNBC — Tesla"
+    },
+    {
+      "id": "b86e391dd88f398b",
+      "headline": "Teslas Flawed FSD Referral Program",
+      "excerpt": "[object Object]",
+      "publishedAt": "2026-12-10T04:57:39.000Z",
+      "url": "https://cleantechnica.com/2026/12/09/teslas-flawed-fsd-referral-program/",
+      "sourceId": "cleantechnica",
+      "sourceName": "CleanTechnica"
+    },
+    {
+      "id": "f1b86540c546a2c6",
+      "headline": "Global EV sales hit 2026 high in November as Europe offsets China weakness - Reuters",
+      "excerpt": "Global EV sales hit 2026 high in November as Europe offsets China weakness Reuters",
+      "publishedAt": "2026-12-10T00:04:40.000Z",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZWY1RVd6UmgwOEI0S1lFdDkyTzRuS2hEcHhRcjZfNGJIMVRNcWstZHZldzRCbld0S2R4enVrMkVDUkJtWnkwOGIxQVRyeVctZ29zUkk5c1JUUGh5SDJsTzlKZGNmT182YkVPNjNabVA3MnUyUEF4RzlYczl2T20xcGsyZTZINXFrdm1qajExblI1bGF5OE5TZzl3cmotemg0OG1fVEJlTEd6aW5oLU9QQ1JOVWhHdW9KUFNKRUZubG9YcXJpZElnMHNIMWUzZEk?oc=5",
+      "sourceId": "reuters-tesla",
+      "sourceName": "Reuters — Tesla"
+    },
+    {
+      "id": "afc4379d25a5570c",
+      "headline": "US House advances Chinese vehicle ban",
+      "excerpt": "[object Object]",
+      "publishedAt": "2026-12-09T23:02:00.000Z",
+      "url": "https://driveteslacanada.ca/news/house-passes-connected-vehicle-security-act/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=house-passes-connected-vehicle-security-act",
+      "sourceId": "driveteslacanada",
+      "sourceName": "Drive Tesla Canada"
+    },
+    {
+      "id": "0a1fb5a12a24206a",
+      "headline": "US House approves Chinese car ban bill but fate is uncertain in Senate - Reuters",
+      "excerpt": "US House approves Chinese car ban bill but fate is uncertain in Senate Reuters",
+      "publishedAt": "2026-12-09T22:52:18.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
+      "sourceId": "reuters-tesla",
+      "sourceName": "Reuters — Tesla"
+    },
+    {
+      "id": "ca67772db70a7f9e",
+      "headline": "SpaceX Accuses ATT of Protecting Struggling Satellite Investments in FCC Filing",
+      "excerpt": "[object Object]",
+      "publishedAt": "2026-12-09T22:48:43.000Z",
+      "url": "https://driveteslacanada.ca/news/spacex-att-struggling-satellite-investments-fcc-filing/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=spacex-att-struggling-satellite-investments-fcc-filing",
+      "sourceId": "driveteslacanada",
+      "sourceName": "Drive Tesla Canada"
+    },
+    {
+      "id": "2f2155e85d011575",
+      "headline": "Tesla starts testing FSD v15.1 on Cybertruck ahead of wider rollout",
+      "excerpt": "[object Object]",
+      "publishedAt": "2026-12-09T22:45:31.000Z",
+      "url": "https://driveteslacanada.ca/news/tesla-fsd-v15-1-employees-cybertruck/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=tesla-fsd-v15-1-employees-cybertruck",
+      "sourceId": "driveteslacanada",
+      "sourceName": "Drive Tesla Canada"
+    },
+    {
+      "id": "46c166dff398367f",
+      "headline": "NHTSA finds no evidence of Tesla unintended-acceleration defect - Driving",
+      "excerpt": "NHTSA finds no evidence of Tesla unintended-acceleration defect Driving",
+      "publishedAt": "2026-12-09T21:23:46.000Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVndySUlZbFNEV0JLQWo2R2doZmJqTHdac1JLOUNkbGhla0txcHBta3p6blFWdVBzYmFhTThWNHhFdTNMTGVNQkRlYmJpZUUyb00tRUFNYTM5UEhrNmRXX2NxTUpnSjU2Q3ltaWR6dUVIYXlydW5iMEVrSGF5UkxCVjgyRXJubkZzUmtsX2RYZnFidC04eXJBc2YwS0RRZFZM?oc=5",
+      "sourceId": "nhtsa-tesla",
+      "sourceName": "NHTSA — Tesla"
+    },
+    {
+      "id": "28a900143fb36c11",
+      "headline": "Rivians Are Now Capable Of Point-To-Point Hands-Free Driving, And They Can Order Starbucks For You Along The Way - Jalopnik",
+      "excerpt": "Rivians Are Now Capable Of Point-To-Point Hands-Free Driving, And They Can Order Starbucks For You Along The Way Jalopnik",
+      "publishedAt": "2026-12-09T20:45:45.000Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN015UnBwOWQ4eXo1OUZBTHYxNFZZazlLWERyS24xOFlZYXp0X21PRld4alhObnRidERiSjZsd0ZwUEtTMWEwbmx3REN1X19RTjFtajdOVFhoUWxBbFNYaW1ucXNjQklnN0dCSk5TVk5nd0ZsLXlkRGMzSWxYaXg3VWtzMHpDSXJNaWFIOGREQmQ5dndOblUxNlJ5Sl9lUkRRazQzR2FLRQ?oc=5",
+      "sourceId": "jalopnik-tesla",
+      "sourceName": "Jalopnik — Tesla"
+    },
+    {
+      "id": "5c33364586735d3a",
+      "headline": "OpenAI announces ChatGPT interventions to limit potentially harmful situations - CNBC",
+      "excerpt": "OpenAI announces ChatGPT interventions to limit potentially harmful situations CNBC",
+      "publishedAt": "2026-12-09T20:03:32.000Z",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWX2RrRWE3bFBzN2V5ZVVZOVRWMmlubFhrVVNOb3Y0Z245V2hJX1A4QXBWTzVyeUh2UDhodG5QTGlMTUpKRjNiR1FMemJycW0zRjZ6WU1wOWJheTFodXZGVlF6SDBUUHNiMXlQTXFIQXpLVEFpSWgwSmluNNIBgAFBVV95cUxPZ3VpckFIdGlOeV9aclZaVDlWdkpQNDNkV1VjaFRkM25HeGRHdUxqZFI5STcwb0dNQ3hJZFAyVlNSR1NENEdYYk1qbThqLUJDZXlSVEc3Vm1PdzdVc2VaUkFxZmpydXBmeFBMRE4xTGZIVmlGV3B5YzVjTXNlei15TQ?oc=5",
+      "sourceId": "cnbc-tesla",
+      "sourceName": "CNBC — Tesla"
+    },
+    {
+      "id": "36248000a0ae6884",
+      "headline": "Here's The Porsche 718 Boxster EV With Essentially No Camouflage - Jalopnik",
+      "excerpt": "Here's The Porsche 718 Boxster EV With Essentially No Camouflage Jalopnik",
+      "publishedAt": "2026-12-09T19:57:06.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWi10SjlPN0ZwSjFrbnQ0clNUdHA1dlQydkJRMGJIMjNOSHJhYWxMd2R2dEpCZmMtbmlFMnVVSFlNOG53NHBEMWRMVjB1UzV2MzctZndSajdPMGZRRlZxS0tVY0QzUGZxUG82RTliV3U4TEpLME9ZeWhGc29LRmVJcUtsQnE4cXc?oc=5",
+      "sourceId": "jalopnik-tesla",
+      "sourceName": "Jalopnik — Tesla"
+    },
+    {
+      "id": "5ccc53d9ffd66ad3",
+      "headline": "Reckless Drivers And Superspeeders Now Screwed After D.C., Maryland, And Virginia Agree To Chase Tickets Across State Lines - Jalopnik",
+      "excerpt": "Reckless Drivers And Superspeeders Now Screwed After D.C., Maryland, And Virginia Agree To Chase Tickets Across State Lines Jalopnik",
+      "publishedAt": "2026-12-09T19:25:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcEVseXgwMzFTSjFSSTYtckdpU1RDZkU1ckRjUEZDWGlyeXBVQ1ZSdk1RU2VBejU2TmFfVmhRSU9nTjlfV1F3bWF4VE9Db19HRE5ZTFJsOW1uRl9Kc1huNWlqenA3YmdXNERJeldJNFJrVjhMdmlfeHFnelZlWHpuQVZmeWhUYVdMS2l1WGhFdTJ2T1BqRlA0eF9CbHg?oc=5",
+      "sourceId": "jalopnik-tesla",
+      "sourceName": "Jalopnik — Tesla"
+    },
+    {
+      "id": "94aa7d7875297839",
+      "headline": "Rivian and Lucid face a possible U.S. import ban over Honeywell patents",
+      "excerpt": "[object Object]",
+      "publishedAt": "2026-12-09T19:09:07.000Z",
+      "url": "https://driveteslacanada.ca/news/rivian-lucid-itc-import-ban-honeywell-patent-case/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=rivian-lucid-itc-import-ban-honeywell-patent-case",
+      "sourceId": "driveteslacanada",
+      "sourceName": "Drive Tesla Canada"
+    },
+    {
+      "id": "8947175a550dd73e",
+      "headline": "Rivians Answer to Tesla FSD Begins Rolling Out Next Week",
+      "excerpt": "[object Object]",
+      "publishedAt": "2026-12-09T18:57:29.000Z",
+      "url": "https://driveteslacanada.ca/news/rivian-point-to-point-autonomy-ai-day/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=rivian-point-to-point-autonomy-ai-day",
+      "sourceId": "driveteslacanada",
+      "sourceName": "Drive Tesla Canada"
+    },
+    {
+      "id": "ee5a4006801a6c3a",
+      "headline": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
+      "excerpt": "[object Object]",
+      "publishedAt": "2026-12-09T18:52:59.000Z",
+      "url": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+      "sourceId": "teslarati",
+      "sourceName": "Teslarati"
+    },
+    {
+      "id": "4c5e2e26d14ba919",
+      "headline": "Arete initiated coverage on Tesla with a new price target - Quantisnow",
+      "excerpt": "Arete initiated coverage on Tesla with a new price target Quantisnow",
+      "publishedAt": "2026-12-09T18:52:01.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMXFZUlpNQU44RVdScEVjaUJmQUZibjIxcFc0VFZFMk5icXMwdFdhMUF2endRRmRXLTdnNmJqM0Rybl9ZUnMyZWhBand6MWcxeTdrb0ZKNU5UNEZ3Z0JmbG5FYWprTGxzdVR0cGxsN2czdHdNaTZRYVdSeXdpYnN2WEc3eVJZc2w4RExPVWsxM3FYd2EyLTF0c3g4LTVkRFA4cHc?oc=5",
+      "sourceId": "tesla-press",
+      "sourceName": "Tesla Press Releases"
+    },
+    {
+      "id": "af2b4adf2b690a59",
+      "headline": "Tesla redesigns Tidal for Holiday Update, adding gapless playback and USB downloads",
+      "excerpt": "[object Object]",
+      "publishedAt": "2026-12-09T18:47:01.000Z",
+      "url": "https://driveteslacanada.ca/news/tesla-tidal-redesign-gapless-playback-usb-downloads/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=tesla-tidal-redesign-gapless-playback-usb-downloads",
+      "sourceId": "driveteslacanada",
+      "sourceName": "Drive Tesla Canada"
+    },
+    {
+      "id": "944a5b6dbe5b0e85",
+      "headline": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams - CNBC",
+      "excerpt": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams CNBC",
+      "publishedAt": "2026-12-09T18:23:05.000Z",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DQS1RVzJpNkJNdU9Pa2ZZQ3BaZDBMeEJhZ0JXbTFuSzVxbjFCczIwM2lpOFByY3pwbTVacjhHdkMzWkM3VU9sRHVKbVpvbVpraUw0bzhZVEwtX2V6XzhMUVpRYVExZ2NORVdnc0Nyd1gxNHVqeDQ1Qmk4RUXSAYIBQVVfeXFMTmY0MUg2cHZtLUx0cFVGT0F2MnFyR2ZGcFQ4RFYzQ1FaeThoNHZIUG1NNS04bUxSTlI2a250SklkakZOcExvam1pX0VJVmE1Q1FoWW53YUQ2RE85LVNwR1A2TDdYM19kQUZvRktOR25IWHB4RVhmaFpOa3BkX3djYzFqQQ?oc=5",
+      "sourceId": "cnbc-tesla",
+      "sourceName": "CNBC — Tesla"
+    },
+    {
+      "id": "5b3f1074b60620e9",
+      "headline": "Lamborghini Recalls 47 Temerarios For Leaky, Fire-Starting Fuel Lines Caused By Botched Warranty Repair - Jalopnik",
+      "excerpt": "Lamborghini Recalls 47 Temerarios For Leaky, Fire-Starting Fuel Lines Caused By Botched Warranty Repair Jalopnik",
+      "publishedAt": "2026-12-09T18:03:43.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVXpibG9HNkNYMmw2TVhheHh6a3IwTHVTRFZfdVdmcl9pNWNtN1dsdUhzbU12NGdkUkxSU3dZUnN3Nnc4MTk1Q1Awd3BoN0sxUFV4dFZHdml2UGFYZzdPdDFoeGttMjE4cWVyOXhsakRDdUZtdnhxV1BLSFExTFctRDFiZkxWTjBRSHUyejNwcUw?oc=5",
+      "sourceId": "jalopnik-tesla",
+      "sourceName": "Jalopnik — Tesla"
+    },
     {
       "id": "ee178ce3efb156da",
       "headline": "Tesla just got its biggest hint that Full Self-Driving will get its elusive EU approval",
@@ -10,6 +208,15 @@
       "url": "https://www.teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval/",
       "sourceId": "teslarati",
       "sourceName": "Teslarati"
+    },
+    {
+      "id": "5466799c8884a3c9",
+      "headline": "1968 Shelby Mustang GT500KR With Fuel-Injected 428 For Sale With 59k Miles Shown Deserves To Be Driven - Jalopnik",
+      "excerpt": "1968 Shelby Mustang GT500KR With Fuel-Injected 428 For Sale With 59k Miles Shown Deserves To Be Driven Jalopnik",
+      "publishedAt": "2026-12-09T17:15:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLXRUejRoSVBpWVFYVVpMdkVuSENpN0hjSkdsc1FvWE1IcnhwMWM3c2U4b2N4WFk5LVJKYmk2enhVOF9MTV9IVVVDRWJZM2J0ZnhfWlZkV0FJUXRoWDh6T0lJWUtsbEY0a3pwdjVNUlRDNUEzQ0Y2dVM4TlV2dG9ETGU5TDBLU0xOXzJtX3RsckpydmFNZ1E?oc=5",
+      "sourceId": "jalopnik-tesla",
+      "sourceName": "Jalopnik — Tesla"
     },
     {
       "id": "e8097120f14a0290",
@@ -21,6 +228,15 @@
       "sourceName": "NHTSA — Tesla"
     },
     {
+      "id": "c7a6425504d35970",
+      "headline": "Tesla avoids recall of 2.2 million vehicles after federal acceleration probe - Austin American-Statesman",
+      "excerpt": "Tesla avoids recall of 2.2 million vehicles after federal acceleration probe Austin American-Statesman",
+      "publishedAt": "2026-12-09T16:28:22.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXlPZVpueTFxc3RicERIQVYyRWZWMGNFM0FFb3FwUjlaOXpBM1Q3Y05HY0xLdGNTUmo5d0Vxeld6WnJUcFBMQlhhek53TllmYmhuNGZNUnVyLWw5N3lsVkF4X25ab2w5d2JpanhqZ29TTjROX2hRN1dZV0wtWmgzMDhWbTV2RVl6eksxandNSzhTeS1FRlhIZzgxcw?oc=5",
+      "sourceId": "nhtsa-tesla",
+      "sourceName": "NHTSA — Tesla"
+    },
+    {
       "id": "e535be8e5c6bb810",
       "headline": "Rivian unveils the D2 robotaxi for Uber, with self-closing doors and no gloveboxes",
       "excerpt": "[object Object]",
@@ -28,6 +244,15 @@
       "url": "https://driveteslacanada.ca/news/rivian-d2-robotaxi-uber-unveiled/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=rivian-d2-robotaxi-uber-unveiled",
       "sourceId": "driveteslacanada",
       "sourceName": "Drive Tesla Canada"
+    },
+    {
+      "id": "bce80c0f192eb4c3",
+      "headline": "2028 Hyundai Santa Fe Gets A Major Design Overhaul And More Tech After Just 4 Years - Jalopnik",
+      "excerpt": "2028 Hyundai Santa Fe Gets A Major Design Overhaul And More Tech After Just 4 Years Jalopnik",
+      "publishedAt": "2026-12-09T16:19:18.000Z",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWEx2NXVaRlltdzdzVTFVM0RsZFVhMk5seV9GTlhyWXpIMjg4U2dqcFFzMkpwbVlTSzdRMDdUdm8tTEVMbnNoeUtYbGY1VkZzUi1fVWFJOTJ1cVBWd3dNUl84YVhYN2gzZnN6dVY0ODNwdUhWT3hmaDhqc0h6TGdsSDBFbw?oc=5",
+      "sourceId": "jalopnik-tesla",
+      "sourceName": "Jalopnik — Tesla"
     },
     {
       "id": "345c415d309e92ec",
@@ -210,6 +435,15 @@
       "sourceName": "Drive Tesla Canada"
     },
     {
+      "id": "81759a6f16b2c181",
+      "headline": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers - CNBC",
+      "excerpt": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers CNBC",
+      "publishedAt": "2026-12-09T14:30:02.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4dFAzRFhpVy0zLWVkTzhSTTZmQTlGMzNva196elhSRFdPX3piYjUxeGlLVDFkSkFhX0F4cFJvZno3YmczazgzWVMtWlN2dGpIM1pNVnI0djBZcTVrUFYzRVBRZWkxbXpmdTlRS2VPZ2lSVnBX?oc=5",
+      "sourceId": "cnbc-tesla",
+      "sourceName": "CNBC — Tesla"
+    },
+    {
       "id": "dd9ba700c326f9a1",
       "headline": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers - CNBC",
       "excerpt": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers CNBC",
@@ -307,6 +541,15 @@
       "url": "https://driveteslacanada.ca/news/tesla-megapack-mufasa-vlissingen-netherlands/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=tesla-megapack-mufasa-vlissingen-netherlands",
       "sourceId": "driveteslacanada",
       "sourceName": "Drive Tesla Canada"
+    },
+    {
+      "id": "a7b19ddc62e090c1",
+      "headline": "At $5,997, Is This 1958 Citroën 2CV Fourgonnette Quirky Enough For You? - Jalopnik",
+      "excerpt": "At $5,997, Is This 1958 Citroën 2CV Fourgonnette Quirky Enough For You? Jalopnik",
+      "publishedAt": "2026-12-09T13:25:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRURQVVFDZDdjTnRvSU9yMXVWaThPS3JEbXVPQzZZemFqeDAtSTR5WnI3Q1otdzU4M0ZwdFZfWkZ3UG8zZzI0cGZEMHJMa3hvd01FT01OZ0REOHF6bkpKNW5YYWJaRGpGVzU5dEkzdkZDQ3ExbFdyRlU4V01mMGxzMUU1bw?oc=5",
+      "sourceId": "jalopnik-tesla",
+      "sourceName": "Jalopnik — Tesla"
     },
     {
       "id": "15937725f3ebbfbd",
@@ -777,6 +1020,15 @@
       "sourceName": "Jalopnik — Tesla"
     },
     {
+      "id": "333acf244e19cbf2",
+      "headline": "NEWSLETTER: Self-driving nations’ club - Reuters",
+      "excerpt": "NEWSLETTER: Self-driving nations’ club Reuters",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkRLbGM1a0pGMjlwV0tzVVcxUk82Y1RYSlZxTGlSZFZKSERDYUd2a2dnOC12TFA5VkxrSDllamloenE4V0dVX0NoekI2ZTl3Q3pDZTJadVlSTWZ5Ynh1MVAySHZ1b3dLRFVUMU5WbzJYSVhFbTdwUmV1T1ZtSm1lS2M1T0dfTFBZOU9UbE5tVHc3TnhtVUE?oc=5",
+      "sourceId": "reuters-tesla",
+      "sourceName": "Reuters — Tesla"
+    },
+    {
       "id": "a840a547f06397e8",
       "headline": "Lucid loses another midsize leader as cost chief Steuben leaves",
       "excerpt": "[object Object]",
@@ -1137,6 +1389,15 @@
       "sourceName": "CNBC — Tesla"
     },
     {
+      "id": "cc66d9cb198ca07c",
+      "headline": "SpaceX and Tesla end merger talks over valuation dispute - Reuters",
+      "excerpt": "SpaceX and Tesla end merger talks over valuation dispute Reuters",
+      "publishedAt": "2026-12-08T12:28:51.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RU1FKU25iMkJVRjRzeldIMm1VSkMxR05yZU9OU0RrZ2l1TFpKOU5iY0pTYU02Q0tIenczNjQ3QnNrOHNIZ25tZU9DMko2OFA2cWVXQ0lISXc1NXVDU00wZ1Ezek0tcHFQUWNGU2h4MHV1LVkt?oc=5",
+      "sourceId": "reuters-tesla",
+      "sourceName": "Reuters — Tesla"
+    },
+    {
       "id": "7fc9ae7c6af04524",
       "headline": "ExxonMobil to divest from Indonesia's Cepu oil and gas block, upstream regulator says - Reuters",
       "excerpt": "ExxonMobil to divest from Indonesia's Cepu oil and gas block, upstream regulator says Reuters",
@@ -1227,6 +1488,15 @@
       "sourceName": "Reuters — Tesla"
     },
     {
+      "id": "9e38cfe4d8a41349",
+      "headline": "Tech Weekly: SpaceX and Tesla call it off; Nvidia misses a deadline - Reuters",
+      "excerpt": "Tech Weekly: SpaceX and Tesla call it off; Nvidia misses a deadline Reuters",
+      "publishedAt": "2026-12-08T11:05:46.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VRjJMdVQxYTltdUpHMWRnQlpEWmdzdU1wcXpRTHNlbGhIaDVva2tXV3V1VE9WRWxCRUU1SFJJTG5UYmRKSlR2cFNjWEoyVWRxeDFFTWdwZWtDU3lENUgtNFlPN2ZvN1RqLXlXMFZkOTdOcU13dzBkQXBB?oc=5",
+      "sourceId": "reuters-tesla",
+      "sourceName": "Reuters — Tesla"
+    },
+    {
       "id": "b5809ef78e9e6d28",
       "headline": "Russia's seaborne oil exports set to rise as drone attacks curb refining - Reuters",
       "excerpt": "Russia's seaborne oil exports set to rise as drone attacks curb refining Reuters",
@@ -1279,6 +1549,15 @@
       "url": "https://insideevs.com/news/818035/tesla-cybertruck-portal-axles-unplugged-performance/",
       "sourceId": "insideevs",
       "sourceName": "InsideEVs"
+    },
+    {
+      "id": "0079144a9782de1d",
+      "headline": "South Korea says US asked for $7.6 billion second payment for Texas AI power plant - Reuters",
+      "excerpt": "South Korea says US asked for $7.6 billion second payment for Texas AI power plant Reuters",
+      "publishedAt": "2026-12-08T07:09:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZGFmMnBpQ1ZMZ3JsVjB5c1FXal9rYl9kVGZfeVlTMGcwTUFOd2JXWTZkS2prV0oxRURYSk01MWJTX1lVY1h2U1ZjRjlxWlpaaFJBM1ljX25qWDJRUDJ1TGpyUnJnWlJwaEJ4WjZXaWw2R1gzR1hUcVd6c0pTNnhNczUzZVhxTjZQREkzWnFGUF96Y2FocjdabVhUeml6Rkhfclc0MlVaVXVscDZuUXhIaWhXZVZ3cWtra2lET3Vn?oc=5",
+      "sourceId": "reuters-tesla",
+      "sourceName": "Reuters — Tesla"
     },
     {
       "id": "49193f086a69debe",
@@ -2233,6 +2512,15 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS1F3aVRVQUltT296bXoyZVpkMFBBZjNQa1VSdTJtamRRcmRUX0dseUJCVHRfQ2hVVk8wZGdzSlI5ci1OSktmVzlpRlNiZWxndjhab3BGQ2NlbHJaeURBS1haZVVOUlpBUld1VWI5SXE3dFQtUFRsRWZjU2l4QkpfcFJhUEtIX0d1UFp3OGd6d2JaLWVhamVzTWttOS1WV1lTR2c?oc=5",
       "sourceId": "cnbc-tesla",
       "sourceName": "CNBC — Tesla"
+    },
+    {
+      "id": "f3929754d7446932",
+      "headline": "Feds Reject Bid to Recall 2.2 Million Teslas Over Unintended Acceleration - Autoblog",
+      "excerpt": "Feds Reject Bid to Recall 2.2 Million Teslas Over Unintended Acceleration Autoblog",
+      "publishedAt": "2026-12-07T13:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjZTbUlzOXBRaW8zOW1mQWczTVlMQVlHUFAtd05RZzdZZGRJam9zZGVUTDNBZ3JlbVlIQlUzNjgxMmhJWGc5QmFHdVdaaFphUWhIbFFsYmxfSFlHamFDQ0VfbmpVZC1nb1ZBeVVhVDV2eUtORTV1SzBmZndnLXBMSWxYRkR0ZzYxUnA4cjRYNVhQT3EwSFdtN2IwTmtoaTNSUUpNblRR?oc=5",
+      "sourceId": "nhtsa-tesla",
+      "sourceName": "NHTSA — Tesla"
     },
     {
       "id": "5c10c9e3f5d8253b",
@@ -5853,6 +6141,15 @@
       "sourceName": "Reuters — Tesla"
     },
     {
+      "id": "9bbb36c736fe6eee",
+      "headline": "Meta faces fines as EU accuses it of failing to protect Facebook, Instagram users from scammers - Reuters",
+      "excerpt": "Meta faces fines as EU accuses it of failing to protect Facebook, Instagram users from scammers Reuters",
+      "publishedAt": "2026-12-03T15:02:21.000Z",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLURrR1R2RWFoQmJ4MjFCV1E5VDhvRjlMdEd0MzVWMFluUkdPWlo1a2lCME5RTnhmNmFQaV9IeFZSNzF3MS1kWXAtU2hNTnlIWURRcVBoUTI1M3NyUEktLVg1aXo2WVdjRnBsN2NOZDN0Z1JpQnhRR1VUVDQ4VksxVkRhQVdKblR1SS1yeHRjY0dLd01vLXFwVUdWemd5ZWhYYzRiQmN4Q0xLTVBPZ2s2eHlMaGVzVzNaVzNDeG93ZUMxSElZT1ZfaHpFU3g5dw?oc=5",
+      "sourceId": "reuters-tesla",
+      "sourceName": "Reuters — Tesla"
+    },
+    {
       "id": "5a84bd5ea82ca2a0",
       "headline": "Israel, India to resume free trade agreement talks next week - Reuters",
       "excerpt": "Israel, India to resume free trade agreement talks next week Reuters",
@@ -5860,6 +6157,15 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMGJUbVZFWmhPUlUwYm95YUJLaE1HenlYMDJjVUhxcDR6MFl0RThaYkF3N01yRTRpS0ZPVmZqRnhkRTAwdTZOenR5UEdXc3drT2Q3NEQ5TjBmQWdPbWxaSWhLcVZ0QWJ2UXBXZWRxME5Zb3dqSjAyc2xNRUhsWmFRcDNYV2xEaXZLOF9yVzV3NmY4OHF5a2lTRVRXeGdXYnBNRGpobUxuVQ?oc=5",
       "sourceId": "reuters-tesla",
       "sourceName": "Reuters — Tesla"
+    },
+    {
+      "id": "7cf6432d6def2d1a",
+      "headline": "Warren Buffett mourned as far more than a great investor - CNBC",
+      "excerpt": "Warren Buffett mourned as far more than a great investor CNBC",
+      "publishedAt": "2026-12-03T14:58:49.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXNBVFlPTGE3MnRHeU9JX05hQS1GdndoQ0hOaWUwQVZHaWthQkRKSE05bUNsdndVWmQwRXV6TjUwN3d3RUxpTWFIOGZoc0p0YlhQX0VnOC1MZlNwbjBJTHlkNEhPYTZYZzlhOUhTSlFxanA1RnlfQnZGUFZGUEJ4OElOamxkbXJ2QUo4Sm03bUQ5c1V6QWtXdtIBngFBVV95cUxNNUdhY1pGS1lDTFQxLTBrck0zcVBpZmhpN3dZSWVsbTZIWVdLNV9mMHFMWldhUnI2SndSS185NjhNRTdPVmdLQmo2aUhwb2JoT0JMeGpWaXJkejZ6Rk9yMnJzc19oaDhoZFZkX1lfUTQzVDhBbDJYUGY3bm8yWHdnLUdVd1QtWTlHTWNRSEl4NTZVTEphVjVjZUtIYng2QQ?oc=5",
+      "sourceId": "cnbc-tesla",
+      "sourceName": "CNBC — Tesla"
     },
     {
       "id": "d879df3c94d31740",
@@ -6294,6 +6600,15 @@
       "sourceName": "Tesla Investor Relations"
     },
     {
+      "id": "0c4f51881be8fa04",
+      "headline": "Polish arms group PGZ to build Barracuda-500 cruise missiles under deal with US firm Anduril - Reuters",
+      "excerpt": "Polish arms group PGZ to build Barracuda-500 cruise missiles under deal with US firm Anduril Reuters",
+      "publishedAt": "2026-12-03T10:47:43.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcEhabll6WE9VbW8xZEpkTDItZzc0THBNdjBnUkQxc0FYZHB3OVlobktFQmFoU0UydkpKWjRjcjh0Q0NpUDdLMGlMVC1jUkdsWlRQM0hxM1VuV1d6eHI2dmJQWngwaDNNR3VOLXpwckFIZEtScVd2a0JaRm1HYnV0Z1RuVGkwQWJiel84VEo4MXdKaWhvblQ1djExa0FBTXZLOVJKNG9ZbDJ3WmpkdzQtVXVwUU9MS0IxOTFnTDdmVlA5c0VTc3duNlhzT1I3OU1CZmE4MVdR?oc=5",
+      "sourceId": "reuters-tesla",
+      "sourceName": "Reuters — Tesla"
+    },
+    {
       "id": "cc5a1a267632c635",
       "headline": "Amazon to buy 120 Blue Origin rocket launches for upgraded internet satellites - Reuters",
       "excerpt": "Amazon to buy 120 Blue Origin rocket launches for upgraded internet satellites Reuters",
@@ -6373,6 +6688,15 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yZXExM3FYN3gxaUJ3WlF1VUlZOTROckVkbVRZSUdDU25kRW1fSEFsU0FlLTh2RlRDVjBFZ1A0LTFPcGx6R3k4V2VoWWtsaWRwekNCN0Q3azU0ejJZM0lYSXpKMnNHaUY5X2RGMGU1eGVkeVVnRFE?oc=5",
       "sourceId": "nhtsa-tesla",
       "sourceName": "NHTSA — Tesla"
+    },
+    {
+      "id": "4966f2a33140374a",
+      "headline": "GSK begins trial to test if shingles vaccine cuts risk of heart attack and stroke - Reuters",
+      "excerpt": "GSK begins trial to test if shingles vaccine cuts risk of heart attack and stroke Reuters",
+      "publishedAt": "2026-12-03T07:55:34.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMnRKR3g1b0NKSmJwd2hhbUNiNjYySEd3cERiREMwWkRwQzF0RDBkSHlnSEllbzVKX05tWTY2ODFyOU4tWUpnamJZR2dmN1JCc2FIX0xmQnMwU1RXNUNRRTlYdU9kSjRGel81N290alRGalpEMUE3NHVmNWxJZThielowMDhBM01SM0VqZ2J4eExkYzdVZnNkcGxVZ2tLWXpEQ01NODBmTGR5enR4WWcySHdRRTFZOXdVLVdvcE9EVmY0SEg0Ul9uRzhiZzdibHRnRGlYYl9qdUdoalE?oc=5",
+      "sourceId": "reuters-tesla",
+      "sourceName": "Reuters — Tesla"
     },
     {
       "id": "9d92f0b8c425f280",
@@ -44677,330 +45001,6 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSnh4Y01HaGtCVG8xcjZrVERkZk1sbHJuWm1pRGxuQm5rbnc4ZW1uWS1ib290cXdVWEwwTE9rVVY5UEJ2b2UyQ3NGczNGZkdYbVFIenBCVGhYY0U1X004SVE1aDF0S1ljNi1XNEwyS1R3UUtib2dxM0kwcDZ1T0E4T2RXbw?oc=5",
       "sourceId": "jalopnik-tesla",
       "sourceName": "Jalopnik — Tesla"
-    },
-    {
-      "id": "044095f193ea66d6",
-      "headline": "Fiserv cuts 3,000 employees and contractor jobs under new CEO - Reuters",
-      "excerpt": "Fiserv cuts 3,000 employees and contractor jobs under new CEO Reuters",
-      "publishedAt": "2026-11-03T15:21:08.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcmkydUVybDNIcXM0MXFSNERUa0VibktuX0pNRjc3NzJrS1ZxaUx1ckRsbUxmbV8tSElVZnRBUkxBdTdPOVpXbWp2Vkp5UDlwR2oxSC05VE5PMGgyZS1hWGNRTHVIS0laQzFpSWRBc1E2ZmJpSUZVX28yT256dHJYWmtVQUpnUlIySk9NMG5tcUUyQTkwRXRsMWFaVGNXSXRYdENzMWJYdU11eHlGOWl0RW82RXJXZw?oc=5",
-      "sourceId": "reuters-tesla",
-      "sourceName": "Reuters — Tesla"
-    },
-    {
-      "id": "0a12c95619e18f91",
-      "headline": "DuPont raises annual profit forecasts, sees upbeat Q4 on healthcare, aerospace strength - Reuters",
-      "excerpt": "DuPont raises annual profit forecasts, sees upbeat Q4 on healthcare, aerospace strength Reuters",
-      "publishedAt": "2026-11-03T15:07:55.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR1B5emZqYVk2MXktM1FJMzg4bElzdUlxaXVOT2d2bmd4dDVGZWh6ZmlfdEhoMUdJcl8zUEdaY1FTNHFiMWFRdEhaM1F2Mk1tLUdyU0F0WFJ2dm0wU3RmMTRxQ1oyQnFiUkZ5cEstNV85d2JTWjgzU0xsOGhMTVQ5QjhNVk85OGZwOU5aVng0c3ZVWHQxRFFXTENudnRfaG81czB4b1Nyc2ZxQVdLbVR4UWhTMHF1SnAxNmN2Zw?oc=5",
-      "sourceId": "reuters-tesla",
-      "sourceName": "Reuters — Tesla"
-    },
-    {
-      "id": "74bf7d965b35d2ed",
-      "headline": "I Checked Out Tesla’s New Model YL, Standard Y, Model 3 In Person — Here’s What Surprised Me",
-      "excerpt": "[object Object]",
-      "publishedAt": "2026-11-03T15:07:46.000Z",
-      "url": "https://cleantechnica.com/2026/11/03/i-checked-out-teslas-new-model-yl-standard-y-model-3-in-person-heres-what-surprised-me/",
-      "sourceId": "cleantechnica",
-      "sourceName": "CleanTechnica"
-    },
-    {
-      "id": "2014ecd939f12069",
-      "headline": "Tesla China-made EV sales rise 10.3% in October - grafa.com",
-      "excerpt": "Tesla China-made EV sales rise 10.3% in October grafa.com",
-      "publishedAt": "2026-11-03T15:05:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWGJIa3VXT2h4UGQ5dzhOT1pPNWxXeGVDNU9sdzRjWTZIYXhYQk5xenUzUkswclFMZGQyaUFnREdyczFibmRockk0aG5GajQyWHNCZ1pONE4tQ0JGSnVtVEo2TXpUbVM5QlBKdDVadDFiekNVd2RPQ0NZVC10emViSXZQOTVvWC02VGFkUWY2eGE5dG1HRjVJNlFn?oc=5",
-      "sourceId": "tesla-deliveries",
-      "sourceName": "Tesla Production & Deliveries"
-    },
-    {
-      "id": "175861ce22911610",
-      "headline": "How a SpaceX-Tesla merger could hand Musk majority control - Reuters",
-      "excerpt": "How a SpaceX-Tesla merger could hand Musk majority control Reuters",
-      "publishedAt": "2026-11-03T15:00:25.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4QW9qSjh5dzhQaVI0OEJMRFRUVHFWMkhtRlBrTml5enRTMmZvZUctb1BKY2pEaHhnbnk3bTM1TVNTVTNYWEVJLUxsaS1nSmtxYVdIcFRKNGc3S0VxSWdkamU2eFB3eWc?oc=5",
-      "sourceId": "reuters-tesla",
-      "sourceName": "Reuters — Tesla"
-    },
-    {
-      "id": "bae981020c14566c",
-      "headline": "Portugal readies strict water, energy rules for data centre boom - Reuters",
-      "excerpt": "Portugal readies strict water, energy rules for data centre boom Reuters",
-      "publishedAt": "2026-11-03T15:00:05.000Z",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc01KSFJBLTE4ZFk3US1ybXY3YTBUYVkwdG9fWEJ0cTgzNG5rM1ZkZ1dnTlNuX0FrcjJ3Z0xpeURpdlpHMlZEMkZsUHp3ZVRiNU5XMlJiUV9JbXVYdGdtTlJpTjJ1eDVRWXVfTC05V2FhUkE3YTA5Z1lUWHJvZTRfWlVXaWh5dEN6cHp0akMwakdVTHZIS3dqdWotYTBaM0g1ODVNN3lTT3hHbFhfWDBSZg?oc=5",
-      "sourceId": "reuters-tsla",
-      "sourceName": "Reuters — TSLA Markets"
-    },
-    {
-      "id": "3b77f256e314c59d",
-      "headline": "Nexperia sues Wingtech and its founder, demanding compensation for damages - Reuters",
-      "excerpt": "Nexperia sues Wingtech and its founder, demanding compensation for damages Reuters",
-      "publishedAt": "2026-11-03T14:48:47.000Z",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3FlVDNCc0NhUXppRXU0NU82MmNhQzBHbVVqTy1ZY1ZJQTB0T1hReEVvc2thWkZlb2lvOTJUWS1OQ3pYZ1FuYlpxMVJZa1owWWU3SXBKQXdfZEZpaGtLS052akdtNFMyTzFGcTd6Q3d6LVEwZ3ctWU5DWERvOE85VmFZRHA0N3ExdU13ajhIUlhfbVZuZ3g2dXA5bmIxSVhkaFg4VFRTeVBlOUxfMXF5WXdB?oc=5",
-      "sourceId": "reuters-tesla",
-      "sourceName": "Reuters — Tesla"
-    },
-    {
-      "id": "b49fb7dfcd8a11a7",
-      "headline": "People2.0 Named a Leader in Everest Group's CoR and CEoR Solutions PEAK Matrix® Assessment 2026 - Yahoo Finance Australia",
-      "excerpt": "People2.0 Named a Leader in Everest Group's CoR and CEoR Solutions PEAK Matrix® Assessment 2026 Yahoo Finance Australia",
-      "publishedAt": "2026-11-03T14:25:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeEdwd0dzWVJlTUZoSGp0c1djM1o1S0k2OXRLNEd0bVlaR0RHd1NRbFYxYllKVDBfTkhFWlVsUHJlaXFuNWVBLV9hRjVyWjVYZjJjQ0ZvaG5hdWRPNEVtaWJPaGdQWmpCbERhVXJOQm0wTzZJOW0zTjJGbGw3UFlLbTZKelBIUQ?oc=5",
-      "sourceId": "tesla-press",
-      "sourceName": "Tesla Press Releases"
-    },
-    {
-      "id": "ad4654b957256256",
-      "headline": "What Recessionmobile Should Automakers Build? - Jalopnik",
-      "excerpt": "What Recessionmobile Should Automakers Build? Jalopnik",
-      "publishedAt": "2026-11-03T14:25:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLUJyQ1B1eG50Njc4ejRDRHRDMXpMUWZHbG5QcDI5ME1MNjlzejVlOWhzS05JSzlGT0xfaGFNb2ZWYWgzWWpadWxsb3FFZ2FSUDZ4M05HdVF6RjFxcDF0dDdKeklCTENjS09ZV1hiaXZrUmVDclVwZTBrNVlFUVdveGMtRk1tdzREVk05U0ZLSXk?oc=5",
-      "sourceId": "jalopnik-tesla",
-      "sourceName": "Jalopnik — Tesla"
-    },
-    {
-      "id": "de31ad8d688f6cf3",
-      "headline": "Ferrari says Luce EV sold out for 2027, expects demand to grow further - Reuters",
-      "excerpt": "Ferrari says Luce EV sold out for 2027, expects demand to grow further Reuters",
-      "publishedAt": "2026-11-03T14:15:43.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdEgxRWNQRFJDcDZscDhCUHBqM3NMVWlFU1BWWUViQU1iaUNIN3dnaDFFM1Jka3Z2bVdFZmRmWG1VeEwzNW5HQmN1elVxSDlwT1BQR2lkUGFZZkhFOW9GSkgzejVuY1lrU1VZVHFxU2pGRzg2c3Q3dzZCR1hKeWx2Rk9uanhseUE1NFlOM0RCVDlxX2RkcDMwc0hFY1BBdzJTTHJsWkVvR2hVVU0td3ZVbnVRS1JfVnJUQzFUVDd6bUE?oc=5",
-      "sourceId": "reuters-tesla",
-      "sourceName": "Reuters — Tesla"
-    },
-    {
-      "id": "68b8d7292e36686f",
-      "headline": "Tesla wins trade zone status for Texas Megapacks, but China tariffs stay",
-      "excerpt": "[object Object]",
-      "publishedAt": "2026-11-03T14:15:23.000Z",
-      "url": "https://electrek.co/2026/11/03/tesla-megapack-texas-foreign-trade-zone-china-tariffs/",
-      "sourceId": "electrek",
-      "sourceName": "Electrek"
-    },
-    {
-      "id": "68b8d7292e36686f",
-      "headline": "Tesla wins trade zone status for Texas Megapacks, but China tariffs stay",
-      "excerpt": "[object Object]",
-      "publishedAt": "2026-11-03T14:15:23.000Z",
-      "url": "https://electrek.co/2026/11/03/tesla-megapack-texas-foreign-trade-zone-china-tariffs/",
-      "sourceId": "electrek-tesla",
-      "sourceName": "Electrek — Tesla Guide"
-    },
-    {
-      "id": "4fded843e877445b",
-      "headline": "Tesla China records 10.3% sales growth in October as momentum continues",
-      "excerpt": "[object Object]",
-      "publishedAt": "2026-11-03T14:13:52.000Z",
-      "url": "https://driveteslacanada.ca/news/tesla-china-october-2026-sales-growth/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=tesla-china-october-2026-sales-growth",
-      "sourceId": "driveteslacanada",
-      "sourceName": "Drive Tesla Canada"
-    },
-    {
-      "id": "52d0f027fe16f122",
-      "headline": "EXCLUSIVE: NNPC IPO will likely start with 5% to 10% listing, CEO says - Reuters",
-      "excerpt": "EXCLUSIVE: NNPC IPO will likely start with 5% to 10% listing, CEO says Reuters",
-      "publishedAt": "2026-11-03T14:09:37.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVTRkSVZlN3RRQ3JyN0ZmTmlZUDZ2UWFCdVVQMktkcllZY3FlTWtkc3hsZFBGSzVsbjN4WktJWEwweXdULUdSVGtIWW96SExfYjUwUmRKVG9EaHlqbWRSNGQyWkI5aTh4STNTa3g2ZnBrVjlQTUlkRGtvb3hXSnVKYlFZMjV3d0NldlZKc3ZVOVJZS2FoMFBIMG1hTmZtWkkxOGlVTHVxcDk?oc=5",
-      "sourceId": "reuters-tesla",
-      "sourceName": "Reuters — Tesla"
-    },
-    {
-      "id": "61a60cb5e755283b",
-      "headline": "Hyundai's XRT Off-Road Division Is On The Right Path But A Step Behind - Jalopnik",
-      "excerpt": "Hyundai's XRT Off-Road Division Is On The Right Path But A Step Behind Jalopnik",
-      "publishedAt": "2026-11-03T14:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbnU1OENFTFdmU2Q4dzZRWi16ZnBjRE1MTFoyMkVYR05DT0FtcFQyZ2tvX2VJLVdHdk9EUE54bmthQ0NlaHRfclduWDdpX1ZzbDR1Mm50NlhqclVNSjQ0N0lXd2lieUtLc1EzdFhpYlRwVVNRb0VOLWIyTWRPTHRPRUVNd05MVXlrSHpwQVMwbThmUmlSTlI0Tk5XWQ?oc=5",
-      "sourceId": "jalopnik-tesla",
-      "sourceName": "Jalopnik — Tesla"
-    },
-    {
-      "id": "59ebd55ed6a60d64",
-      "headline": "Il trucco di Tesla Powerwall 3 per scaldare l’acqua quando l’energia costa meno",
-      "excerpt": "[object Object]",
-      "publishedAt": "2026-11-03T14:00:00.000Z",
-      "url": "https://insideevs.it/news/814211/tesla-powerwall-3-heat-pump-acqua-calda/",
-      "sourceId": "insideevs-it",
-      "sourceName": "InsideEVs Italia"
-    },
-    {
-      "id": "418c717758fde770",
-      "headline": "CMF rectifies press release: M1 Specialty is not among the reported entities - Yahoo Finance",
-      "excerpt": "CMF rectifies press release: M1 Specialty is not among the reported entities Yahoo Finance",
-      "publishedAt": "2026-11-03T14:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLWRkNXRtM0RIcmtaa0d4NTZ6b0Q5czZSdFU4S2VQZzRmZ2VIQmxBQWRYUVJjRjJDZ1NtVkFHaTV2WlFWTE05N0tnT2JXY1o0V1ZrdnVOLTBJYmNraDhXX2MyaWNiRDJYQjNGUV9oc25mVl80bnE0eHFoYm01YTFkd0FPQXNzQzVNQ0ZjRVhBdzBlTFJFQnpYMllRcw?oc=5",
-      "sourceId": "tesla-press",
-      "sourceName": "Tesla Press Releases"
-    },
-    {
-      "id": "99013dc20505e8fa",
-      "headline": "Legacy Education Inc. Schedules Fiscal Year 2027 First Quarter Earnings Release and Conference Call - Yahoo Finance",
-      "excerpt": "Legacy Education Inc. Schedules Fiscal Year 2027 First Quarter Earnings Release and Conference Call Yahoo Finance",
-      "publishedAt": "2026-11-03T14:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMFZ1NUtMV3JyN2N0XzNxaF93REZ3b1d5c1lNeTIxM2JSOUE0Z3ktdVlINnpBaW9DZXNSU1RPemR2bWQzUllxdzRQeVVYRThmektSYXZwcnlzbXJ1VHNWWWxBTFlFdzhpZUZpZEN2a3ZLckp3MDBIb1gwLUtLV05vNmV6NzgtNjJLVnVsX2s4UGZGRXVDdzVDZHg2SUlmVEE?oc=5",
-      "sourceId": "tesla-press",
-      "sourceName": "Tesla Press Releases"
-    },
-    {
-      "id": "29860839092d16a7",
-      "headline": "Trump Media & Technology Group and TAE Technologies File Amended Form S-4 Registration Statement for Proposed Merger - Yahoo Finance",
-      "excerpt": "Trump Media & Technology Group and TAE Technologies File Amended Form S-4 Registration Statement for Proposed Merger Yahoo Finance",
-      "publishedAt": "2026-11-03T14:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbzNEa2RBZWVrOExJWGt3RGg4eWJjVnlWMnFTRmE3N2xlSnhNS2E0UXlUdXU5YVpObWpxdTAzeVByWlVzeWtwdmY2czk2ZGJPbXV0Q21hbnBoSzdJbF85N09LSGpIeTV2aFhMNW1vVnlCNU9BTFo3bDQ2ajRlYllJTVBiR0JDZ0ZJeXpXVW1McDc3b1BjTmdHZGVkb2ZUdw?oc=5",
-      "sourceId": "tesla-press",
-      "sourceName": "Tesla Press Releases"
-    },
-    {
-      "id": "ae9901a7b6f858af",
-      "headline": "SpaceXs Starlink Mobile Plans Rattle Americas Three Largest Wireless Carriers",
-      "excerpt": "[object Object]",
-      "publishedAt": "2026-11-03T13:47:00.000Z",
-      "url": "https://driveteslacanada.ca/news/spacex-mobile-network-rattles-att-verizon-t-mobile/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=spacex-mobile-network-rattles-att-verizon-t-mobile",
-      "sourceId": "driveteslacanada",
-      "sourceName": "Drive Tesla Canada"
-    },
-    {
-      "id": "e683b86116a7282f",
-      "headline": "NeoVolta Announces Timing of First Quarter Fiscal Year 2027 Earnings Release and Conference Call - Yahoo Finance",
-      "excerpt": "NeoVolta Announces Timing of First Quarter Fiscal Year 2027 Earnings Release and Conference Call Yahoo Finance",
-      "publishedAt": "2026-11-03T13:30:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2p6RUhIWkk0SVhkOHRJc2hpMEJEZThhR1RuYlFCMllMN3RDX1o0Y0VCVzdaa0Y5ejBpOVJ4ckpnYmt5WGhhRXZKMkZjeVlnU05seHJldzhEYmpWOTVMaHpkcDNXTU1QWGhZU0F4LWkxNlp5eEpxaWp0NWFnN1YzLWFTS1NObVJ4VERSTVJ0dEdSQlNjYndBbkJ6dm0?oc=5",
-      "sourceId": "tesla-press",
-      "sourceName": "Tesla Press Releases"
-    },
-    {
-      "id": "13b5e500c1d5755d",
-      "headline": "Here are Tuesday's biggest analyst calls of the day: Apple, SpaceX, Nvidia, Palantir, Marvell, Bloom Energy & more - CNBC",
-      "excerpt": "Here are Tuesday's biggest analyst calls of the day: Apple, SpaceX, Nvidia, Palantir, Marvell, Bloom Energy & more CNBC",
-      "publishedAt": "2026-11-03T13:25:04.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS2FGQ1B2MTQxSUZkdEFWMlp1ZUdQd013UWhlNU51TVh4Z0JiLUxzQ010clVZRC1qNmhyNmdIVXppMlFSSzM3cnhnRFpoWDB4TkUxcGFsWV91aUxzT0JQWUdhYmdETTF0Qi1fOE5ZT2RhWVNKM2tIc2Y5bjhHY2w3NmlLRUFHcWx3d0tuamJrNTR1bXM3YzNWczBjbnpGeHdCRU9lWVNFTQ?oc=5",
-      "sourceId": "cnbc-tesla",
-      "sourceName": "CNBC — Tesla"
-    },
-    {
-      "id": "2d17d064b60ccb75",
-      "headline": "At $7,450, Could This Clean 2001 Audi A4 Avant Quattro Be The One For You? - Jalopnik",
-      "excerpt": "At $7,450, Could This Clean 2001 Audi A4 Avant Quattro Be The One For You? Jalopnik",
-      "publishedAt": "2026-11-03T13:25:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoNjJHcVdsSzR5Mk5Tb2pEc0JyUVVfV1NfdzFGOEo0ejNwUEpMbXJfZUtoVFRMM3hzN0w3ZGVma1FkWlBfQlhiSVN4YW9zZzdweVk2dTU2QTEtaUMxZS1rQnA2ai1NZE85aGRQeXFPcC1GTGI2OW9FUXVtLWVpV3c?oc=5",
-      "sourceId": "jalopnik-tesla",
-      "sourceName": "Jalopnik — Tesla"
-    },
-    {
-      "id": "cdb70828bab47673",
-      "headline": "Ferrari raises 2026 guidance after Q3 earnings beat - CNBC",
-      "excerpt": "Ferrari raises 2026 guidance after Q3 earnings beat CNBC",
-      "publishedAt": "2026-11-03T13:01:55.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PSWVmSXl3Q3lZaVctQktBZVloVkJ4MVZoVUhzNWtIVC1Hdk41ek9NMlJqT3NtUjRVbFlwV3pDOEtobDBFak4yX1RqcnNzNGEtMVRtU0VaTzh4U2VZQ0gzR19nSE1JSkVNODlkT0tWLVFuYU9f0gF6QVVfeXFMUHh2cnVBLXRGS2VUWlFCVXZtWDlKVUJmNmxpWTEwRnpnOE9iWjZsWUM0OXYtUGNYT2FCblpTcVFxTzRUbWdOOTkwcHA3dVAyTHNfX1pVUVNWcEh0Q0JvcmMzcWN0Qjk0UUhJazJaYzRSSXpOb1gxSWdvQ2c?oc=5",
-      "sourceId": "cnbc-tesla",
-      "sourceName": "CNBC — Tesla"
-    },
-    {
-      "id": "e05af8b40387c66f",
-      "headline": "TEAM, INC. Announces Timing of Third Quarter 2026 Earnings Release and Conference Call - Yahoo Finance",
-      "excerpt": "TEAM, INC. Announces Timing of Third Quarter 2026 Earnings Release and Conference Call Yahoo Finance",
-      "publishedAt": "2026-11-03T13:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnp6SzZSVVRya3BjSTBKX3htTFdjaS1rTmdqMmd1SWdDbl9rM20zb0E3MmZ0WF9WMWg5S3U0SXQ2bE5VTUdkcS1HdWIwaGRyU2FMU21za190Vjlzb0p2Sm1UQk5HX3dwN19JVUNZUlM0a0xvVDJKRHc0SlAweTRrOWp5TDhBMTMwb1poSnBTcVJXTGgwREdrNnozNlE?oc=5",
-      "sourceId": "tesla-press",
-      "sourceName": "Tesla Press Releases"
-    },
-    {
-      "id": "d680bb5ec23adc32",
-      "headline": "CVR Energy to buy two Marathon refineries, marketing business for $4.2 billion - Reuters",
-      "excerpt": "CVR Energy to buy two Marathon refineries, marketing business for $4.2 billion Reuters",
-      "publishedAt": "2026-11-03T12:47:59.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcmdYZm9MQzlBTU5OQlhkMjctbXJCcWhmck1Ma3hSTTFVN2kydnJIVFZTTGQycUVHcFlaUV9KRnVFU1dqSXJzcW51R3liV0F5V0tIZWZud2NGb3FPYUhBMHBEakd2a1JaQUJvdmN0cjJuN2JPS0x0SEdJYjBDQVBoRngwM3dvaWxudi10TkZHRVV1TWgxZlZuNXhRRHVZaVhac1ROeXBXeHQ1SnFpbFJLQk91a21xWWsyOXgyMlV3R3NxbHc?oc=5",
-      "sourceId": "reuters-tesla",
-      "sourceName": "Reuters — Tesla"
-    },
-    {
-      "id": "2502d61f3b79c2d8",
-      "headline": "China's Baidu launches AI model simulating road environment for robotaxis - Reuters",
-      "excerpt": "China's Baidu launches AI model simulating road environment for robotaxis Reuters",
-      "publishedAt": "2026-11-03T12:44:36.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlBTNlBkSzVNYUdnYUdqdDdXSUxPbGFmQkhtZXpFdmIxY0ZCN1dBUEhXT05Jd3lvelZOalJkQkJRTkppamVnSndpRzE5SzZZTHZNbE9sdkYwQ1FZakRMQnVXcnlQNTVGQUZCenlic1ZkYkxUMjY2aWo4MDF5X2Rma0w5TjVjcF9ycDl6YTdlUDJfZzE3dEpvMFdnWTZOb3RMaGRyMERRQTFKdklIOXB5TnlYMmwwUQ?oc=5",
-      "sourceId": "reuters-tesla",
-      "sourceName": "Reuters — Tesla"
-    },
-    {
-      "id": "2502d61f3b79c2d8",
-      "headline": "China's Baidu launches AI model simulating road environment for robotaxis - Reuters",
-      "excerpt": "China's Baidu launches AI model simulating road environment for robotaxis Reuters",
-      "publishedAt": "2026-11-03T12:44:36.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlBTNlBkSzVNYUdnYUdqdDdXSUxPbGFmQkhtZXpFdmIxY0ZCN1dBUEhXT05Jd3lvelZOalJkQkJRTkppamVnSndpRzE5SzZZTHZNbE9sdkYwQ1FZakRMQnVXcnlQNTVGQUZCenlic1ZkYkxUMjY2aWo4MDF5X2Rma0w5TjVjcF9ycDl6YTdlUDJfZzE3dEpvMFdnWTZOb3RMaGRyMERRQTFKdklIOXB5TnlYMmwwUQ?oc=5",
-      "sourceId": "reuters-tsla",
-      "sourceName": "Reuters — TSLA Markets"
-    },
-    {
-      "id": "4e22842532adae38",
-      "headline": "Kenya discharges five Ebola patients, no new cases reported - Reuters",
-      "excerpt": "Kenya discharges five Ebola patients, no new cases reported Reuters",
-      "publishedAt": "2026-11-03T12:21:43.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOODdWbnNRNWxNSklmYmpTa1pza1dkZmszcC05RWdxUFBWQmlUdGNVU2oxSnNpbUdaa2NJbmozTGtXRW9OQkZKZnRkT3lYdF9pdkdHWkNnVjB0c1JDNktoaUFualU5UlUwM0RubGtWWm9GUG5jVE4tNUhOdEx5VW9KLXRnbW9DTFRNUldfSVhWQzRMTGQ3QTM1bUdhMl9aeURKZmNxcHI5RFc4a1pOYVVMejZWZjZOU2phYjFwUkFpSDBjblA4VTZkbWln?oc=5",
-      "sourceId": "reuters-tesla",
-      "sourceName": "Reuters — Tesla"
-    },
-    {
-      "id": "31d052a3d8a2d4af",
-      "headline": "Lonza buys 5 sites from Germany's Merck to more than double US footprint - Reuters",
-      "excerpt": "Lonza buys 5 sites from Germany's Merck to more than double US footprint Reuters",
-      "publishedAt": "2026-11-03T12:12:58.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOakJUNTUwVURYNU9GcVpUZ3hTZS00VWpvSndIekFQbUh1MUJkYzNXWXV6QlhEVkt6SE1NckZ2QVUzYzhpeHlBSmNhYWR0eHgyaEkyZDI4NC1Qa2FOaGhFem9oYnBBTVdrU2FrSTlIdTUzUHZnZ1d3ZzNkM0FSRG1jNkVVN0lzZw?oc=5",
-      "sourceId": "reuters-tesla",
-      "sourceName": "Reuters — Tesla"
-    },
-    {
-      "id": "82367125c42c370f",
-      "headline": "European cities could cut EV grid bill by 40% with smart charging, study says - Reuters",
-      "excerpt": "European cities could cut EV grid bill by 40% with smart charging, study says Reuters",
-      "publishedAt": "2026-11-03T12:07:43.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV3M0WEE0OFcwaEQ5X05VVjRHUTktLUJ3V29PeGpkQlVtdWIzMEVRR0tWWXhWcnVFU3FnNjdnVVF2V3ktVC1VNmFzLWF5dnhiNURYVlFuYjVuUlluVFJ6Tkc3RDNFQ0xZUVptT05pNTZxaWFIZFY5ZU55eWduRjFqTHk1NnNRU3JwTDZ2ZTh0VV9FVE1NVVpMQ0x5LUFVMlQ5dGQ1cW81dTdpejNnbWpndXVyb1Voc2V1czVleA?oc=5",
-      "sourceId": "reuters-tesla",
-      "sourceName": "Reuters — Tesla"
-    },
-    {
-      "id": "48ecfdc929e975f7",
-      "headline": "So What’s Going On With the Cybercab? - Changing Lanes | Andrew Miller",
-      "excerpt": "So What’s Going On With the Cybercab? Changing Lanes | Andrew Miller",
-      "publishedAt": "2026-11-03T12:03:57.000Z",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNUJMd19lM3pPQmtHcndOMmlUUThWWGhsbFA2R1d2WjA5QVhPaV9vY1VPT0dleERRbmRRYzBtakJVX2RwRmpJcmFuS1JCY0dsWFhVQUIzcHFHc0hZLWdiWEhUWWRUXy1NSlZkTk1HV1oxNlcxZVAtZ2tIOUJIb0xhbmJNVQ?oc=5",
-      "sourceId": "nhtsa-tesla",
-      "sourceName": "NHTSA — Tesla"
-    },
-    {
-      "id": "06f897df826a4e0c",
-      "headline": "So What’s Going On With the Cybercab? - Changing Lanes | Andrew Miller",
-      "excerpt": "So What’s Going On With the Cybercab? Changing Lanes | Andrew Miller",
-      "publishedAt": "2026-11-03T12:03:57.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeHAwcTZmTm9UdzcxZzlJeHcxWGhWNlBJRXV4enBkZG1VUGlpaEFpdC1wQXk4QVFNbzI5d3dld3BFamRSMGQtN0ZydVNzdFpTZ193dlNRZUtwdFRBekhvQ3pGb3lrTE5sbUZPdkh5SmFjX0lXR2NneXZTWG10U0VXT21kdGM2dTI0VXhVRll6YXlEajhPYU0weldCRDdmV3JkZFFIUUtGcExtNmpfY1JBUzVWM2w3d3Zuc3pWQTB3eEZiQXpKcHdiZ2F0eGZaMThxY0hEVHVHdk5kdnVWS3c?oc=5",
-      "sourceId": "nhtsa-tesla",
-      "sourceName": "NHTSA — Tesla"
-    },
-    {
-      "id": "026261b0e39d45ce",
-      "headline": "Two Tesla cars are available to rent by the hour or day at a Fort Myers apartment community. - Stock Titan",
-      "excerpt": "Two Tesla cars are available to rent by the hour or day at a Fort Myers apartment community. Stock Titan",
-      "publishedAt": "2026-11-03T12:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUF91bHBuNmdlay1QelpLWVhNcTFKWUZrNTBTeFBKT1lRSDUyS3ZRMlVSbGl5UHZLUDJQdFVCQllKV01jMlY4ZWIwUmNIWkp5T0ZCR1pycWNDc0tKMGo5d3NSZU9heWg1QzcyUmN5eVdpdkNxQ3V2NmJxYmJFYjMycGNrZ1JzM2hIM1hKMDFoalFBbXM5Z3UyNkF5bFh4cmgzbE9oVEZuX2xib3U4LVo2UzdfOF9rVWM?oc=5",
-      "sourceId": "tesla-press",
-      "sourceName": "Tesla Press Releases"
-    },
-    {
-      "id": "611af79ae289877c",
-      "headline": "Fermi Provides Update on Lease Agreement as Parties Work Toward Closing - Yahoo Finance",
-      "excerpt": "Fermi Provides Update on Lease Agreement as Parties Work Toward Closing Yahoo Finance",
-      "publishedAt": "2026-11-03T12:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQk9fb1ZXblBLREg1aFYzbW56S3A1Uy1SaTNSZU05bGtTRm5wLTN4anFEQW1jNkdJd0pfZFFfMWVkUmV4NFlJSFkxQmhtZm9JaC1ZazdXVWZvSVVRVXZSZHVrbkRwb1pyZDgzT0F5eFVkNldTSWp0OTJRd2gzVFgwRXp5cVR1YXljclNBeG83d0NBV1dLaUdEWHM4cksyX2J5SHN4UGRn?oc=5",
-      "sourceId": "tesla-press",
-      "sourceName": "Tesla Press Releases"
-    },
-    {
-      "id": "37e42e3c316e11a5",
-      "headline": "PODCAST: Election Day, Musk's power play and walker comes home - Reuters",
-      "excerpt": "PODCAST: Election Day, Musk's power play and walker comes home Reuters",
-      "publishedAt": "2026-11-03T11:58:14.000Z",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTU9LSjRIaFc1V2k0TjZkYzFUaXZWanNRbFZkTkJ2b29tbGlyYmd4aGNfaDVsdVpoaHdsdWduVThKOXdsbWluM0FpTVFBbXJZUWdvaUpxYy1iSHhkQlpiZ01lYXhvVE5IZDRIcmFuMENic0d2TWF3NjZmeURXeHlVU2IwWkxuOVhTc2JBS0hGek4xOHVnbHBB?oc=5",
-      "sourceId": "reuters-tesla",
-      "sourceName": "Reuters — Tesla"
     }
   ]
 }
